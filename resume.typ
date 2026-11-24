@@ -4,7 +4,7 @@
 #let name = "Sandip Sapkota"
 #let location = "Dharan / Tulsipur, Nepal"
 #let email = "sandipsapkota9844@gmail.com"
-#let phone = "+977 9748706471 "
+#let phone = "+977  "
 #let github = "github.com/dev-sandip"
 #let personal-site = "thesandip.dev"
 #let linkedin = "linkedin.com/in/sandip-sapkota"
@@ -18,7 +18,7 @@
   personal-site: personal-site,
   linkedin: linkedin,
   accent-color: "#2c5282",
-  font: "New Computer Modern",
+  font: "Charis SIL",
   paper: "us-letter",
   author-position: left,
   personal-info-position: left,
@@ -39,7 +39,7 @@
   title: "Backend Developer",
   company: "Saypatri Group",
   location: "Nepal",
-  dates: dates-helper(start-date: "Oct 2025", end-date: "Present"),
+  dates: dates-helper(start-date: "Oct 2025", end-date: "Feb 2026"),
 )
 - Developing scalable services for high-traffic e-commerce platforms using Node.js & PostgreSQL
 
@@ -61,6 +61,16 @@
 - Built scalable backends with Express.js, MongoDB, TypeScript & Prisma
 
 == Projects
+#project(
+  name: "Wallet Pay",
+  role: "Developer",
+  // dates: dates-helper(start-date: "2024", end-date: "2025"),
+  url: "https://github.com/dev-sandip/wallet-pay",
+)
+
+- Designed a wallet-to-wallet transfer system addressing duplicate transactions, inconsistent balances, and partial database updates using idempotency keys, request hashing, and atomic database transactions.
+- Implemented a double-entry ledger and audit logging system to ensure balanced financial records, transaction traceability, and reliable tracking of every wallet operation.
+
 #project(
   name: "ACES Web Platform",
   role: "Backend Developer",
@@ -88,6 +98,12 @@
 
 == Extracurricular Activities & Leadership
 #extracurriculars(
+  activity: "Technical Lead at AWS Student Builders Group IOE Purwanchal Campus",
+  dates: dates-helper(start-date: "March 2025", end-date: "Present"),
+)
+- Serving as Technical Lead for AWS Student Builders Group at IOE Purwanchal Campus, leading initiatives to promote cloud computing and AWS technologies among students
+
+#extracurriculars(
   activity: "Technical Coordinator & Mentor, ACES (Association of Computer Engineering Students)",
   dates: dates-helper(start-date: "Feb 2024", end-date: "Feb 2025"),
 )
@@ -100,7 +116,7 @@
 )
 - Served as Executive Member & Event Coordinator at event jointly organized by EXCESS and ACES
 == Skills
-- *Programming Languages*: JavaScript/TypeScript,Go Lang, Node.js, Express.js, Python, C, Java ,
-- *Frameworks & Tools*: MERN Stack, Next.js, Prisma, Tailwind CSS, Git, Linux, Docker
+- *Programming Languages*: JavaScript/TypeScript,Go Lang, Node.js, Express.js, Python, C,
+- *Frameworks & Tools*: MERN Stack, Next.js, Prisma, Tailwind CSS, Git, Linux, Docker, Chi
 - *Databases*: MongoDB, PostgreSQL, MySQL
 - *Other*: RESTful APIs, Payment Gateways (Stripe, Razorpay, Khalti), Authentication & Security
